@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src https://script.google.com https://script.googleusercontent.com; frame-src https:; script-src 'sha256-Qpv5y/y/RRHsy8hjiN0oUztjMQYhZgHuIyBFFRY1NN4='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OWL</title>
+<meta name="claude:search" content="OWL: بوابة عربية بتصميم غامق لمواقع وأدوات مجانية في التعليم والبرمجة والتصميم والمكتب والكتب. فيها بحث وأقسام ومفضلة.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Noto+Naskh+Arabic:wght@700&family=Playfair+Display:wght@900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f1e8;--card:#fdfbf6;--fg:#1f2a44;--mute:#5f6472;--acc:#7a2e3a;--line:#ddd0b8;--on:#fff;color-scheme:light}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{background:var(--bg);color:var(--fg);font-family:Cairo,Tahoma,sans-serif;font-size:15px}
+*{box-sizing:border-box}
+.w{max-width:1180px;margin:auto;padding-inline:16px}
+header{position:sticky;top:0;z-index:5;background:#fbf8f1f2;border-bottom:1px solid #ddd0b8}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}
+h1,h2,.title{font-family:'Noto Naskh Arabic',serif;font-weight:700}
+h1{font-size:1.5rem;margin:0;line-height:1.2;font-family:'Playfair Display',serif;font-weight:900}
+.brand small{font-weight:800;font-size:.75rem}
+.menu{display:flex;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px}
+.menu a{color:var(--fg);font-size:.95rem;padding:4px 16px;border-radius:999px}
+.menu a:hover{background:#efe6d4}
+.cta{display:inline-block;background:var(--acc);color:#fff;border-radius:999px;padding:12px 24px;font-size:.95rem;box-shadow:0 10px 24px #7a2e3a40}
+.cta.alt{background:var(--card);color:var(--fg);border:1px solid var(--line);box-shadow:none}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-top:20px;padding:44px;border:1px solid var(--line);border-radius:44px;background:linear-gradient(225deg,#fbf8f1,#eee5d1);box-shadow:0 24px 60px #1f2a4414}
+.eyebrow{color:var(--acc);font-weight:800;font-size:1rem;margin:0}
+.title{font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.35;margin:8px 0;color:var(--fg)}
+.lead{font-size:1.15rem;line-height:1.9}
+.acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:24px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chips a{color:var(--fg);font-size:.85rem;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 18px}
+.feature{display:flex;flex-direction:column;justify-content:flex-end;min-height:540px;border-radius:40px;overflow:hidden;color:#fff;background:linear-gradient(#4a5878,#26324f 55%,#121a2e);box-shadow:0 24px 48px #1f2a4440}
+.feature svg{width:min(70%,300px);height:auto;margin:auto}
+.feature div{padding:0 36px 32px}
+.feature p{color:#f3ecdc;margin:4px 0}
+.feature .title{font-size:2.3rem;color:#fff}
+main{padding-block:32px}
+p{margin:4px 0;color:var(--mute)}
+input{width:100%;margin:16px 0 12px;padding:14px 22px;font:inherit;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:999px}
+nav#t{display:flex;flex-wrap:wrap;gap:8px}
+button{font:inherit;font-weight:600;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:6px 18px}
+button[aria-pressed="true"],#ago{background:var(--acc);border-color:var(--acc);color:var(--on)}
+:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+h2{font-size:1.7rem;margin:32px 0 4px}
+#p{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:12px}
+#p button{border-radius:20px;padding:14px;text-align:right}
+#p button[aria-pressed="true"] small{color:var(--on)}
+#g{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-top:20px}
+article{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:18px;display:flex;gap:8px;align-items:flex-start;box-shadow:0 10px 24px #1f2a440d}
+article div{flex:1;min-width:0}a{color:var(--fg);font-weight:800;text-decoration:none;font-size:1.05rem}article a{unicode-bidi:plaintext}
+small{display:block;color:var(--mute)}.s{padding:0 10px;font-size:1.2rem}
+#owl{cursor:pointer;border:0;background:none;padding:0;border-radius:50%;line-height:0}
+#owl .eye{transform-box:fill-box;transform-origin:center;animation:blink 4s infinite}
+#owl .pu{animation:look 7s ease-in-out infinite}
+#owl svg{animation:tilt 9s ease-in-out infinite}
+#owl.wink .r{animation:wink .7s}
+#owl.wink svg{animation:hop .7s}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+@keyframes look{0%,20%,100%{transform:translateX(0)}30%,45%{transform:translateX(-9px)}60%,75%{transform:translateX(9px)}85%{transform:translateX(0)}}
+@keyframes tilt{0%,70%,100%{transform:rotate(0)}76%,86%{transform:rotate(-9deg)}}
+@keyframes wink{30%,70%{transform:scaleY(.08)}}
+@keyframes hop{40%{transform:translateY(-8px) rotate(8deg)}}
+@media(prefers-reduced-motion:reduce){#owl *{animation:none!important}}
+#owl svg{border-radius:50%}
+#af button{margin-bottom:8px}#al{padding:0;list-style:none}#al li{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:12px 18px;margin-bottom:8px}
+footer{text-align:center;padding:28px 16px;border-top:1px solid var(--line);color:var(--mute)}
+@media(max-width:800px){header{position:static}.hero{grid-template-columns:1fr;padding:24px;border-radius:28px}.feature{min-height:420px;border-radius:28px}}
+.slides{display:grid;min-width:0}
+.slides .feature{grid-area:1/1;padding-top:32px;animation:slide 10s infinite}
+.slides .work{background:linear-gradient(#9a5560,#6b2733 55%,#2e1017);animation-delay:-5s}
+.slides:hover .feature{animation-play-state:paused}
+@keyframes slide{0%,45%{opacity:1;visibility:visible}50%,95%{opacity:0;visibility:hidden}100%{opacity:1;visibility:visible}}
+@media(prefers-reduced-motion:reduce){.slides{gap:16px}.slides .feature{grid-area:auto;animation:none}}
+.eyebrow{color:#8a6a35}.hero,.feature{border-radius:18px}.feature{border:1px solid #c2a36b}.cta,.chips a,#t button,#ago{border-radius:8px}article,#p button{border-radius:12px}
+#qb{position:fixed;left:18px;bottom:18px;z-index:20;width:58px;height:58px;padding:0;display:grid;place-items:center;border-radius:50%;background:var(--acc);border:2px solid #c2a36b;color:#fff;box-shadow:0 10px 24px #7a2e3a66}
+#qc{position:fixed;left:18px;bottom:88px;z-index:20;width:min(360px,calc(100vw - 36px));max-height:70vh;overflow:auto;background:var(--card);border:1px solid #c2a36b;border-radius:18px;padding:18px 20px;box-shadow:0 24px 48px #1f2a4440}
+#qc[hidden]{display:none}
+#qt{font-family:'Noto Naskh Arabic',serif;font-size:1.3rem;line-height:2;color:var(--fg);margin:0 0 8px}
+#qa{margin-bottom:12px}#qc button{border-radius:8px;margin-inline-end:6px}
+footer{padding-bottom:96px}
+#lg{width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:20px;color:#fff;background:radial-gradient(circle at 20% 15%,#7a2e3a,transparent 55%),radial-gradient(circle at 85% 90%,#4a5878,transparent 55%),#121a2e;overflow:auto}
+#lg[open]{display:flex}
+.lcard{position:relative;z-index:1;margin:auto;width:min(420px,100%);padding:32px 28px;text-align:center;border:1px solid #c2a36b80;border-radius:28px;background:#ffffff14;backdrop-filter:blur(18px);box-shadow:0 30px 80px #0008;animation:rise .7s ease-out}
+.lcard h2{margin:8px 0;font-size:2rem}.lcard p{color:#e9e2d2}
+.lowl{font-size:4.2rem;line-height:1.2;display:inline-block;animation:bob 3s ease-in-out infinite}
+#lg input{text-align:center;background:#fdfbf6;color:#1f2a44;border:2px solid #c2a36b}
+#lg button{width:100%;padding:13px;border:0;border-radius:999px;background:linear-gradient(90deg,#c2a36b,#e0c690);color:#1f2a44;font-weight:800;font-size:1.05rem}
+#lg :focus-visible{outline-color:#e0c690}
+.emo span{position:absolute;font-size:2.4rem;animation:float 6s ease-in-out infinite;user-select:none}
+@keyframes float{50%{transform:translateY(-28px) rotate(14deg)}}
+@keyframes bob{50%{transform:translateY(-8px) rotate(-8deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(30px) scale(.96)}}
+#who{border-radius:8px;padding:9px 14px;max-width:170px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.hact{flex-wrap:wrap}
+@media(prefers-reduced-motion:reduce){#lg *{animation:none!important}}
+#pb{position:fixed;right:18px;bottom:18px;z-index:20;min-width:58px;height:58px;padding:0 14px;border-radius:29px;background:var(--acc);border:2px solid #c2a36b;color:#fff;font-size:1.3rem;font-variant-numeric:tabular-nums;box-shadow:0 10px 24px #7a2e3a66}
+#pb.on{font-size:1rem}
+#pc{position:fixed;right:18px;bottom:88px;z-index:21;width:min(330px,calc(100vw - 36px));max-height:calc(100dvh - 106px);overflow:auto;background:var(--card);border:1px solid #c2a36b;border-radius:22px;padding:18px;text-align:center;box-shadow:0 24px 48px #0004}
+#pc[hidden]{display:none}
+.phead{display:flex;justify-content:space-between;align-items:center;font-weight:800}
+#pc button{border-radius:8px}
+.pmodes{display:flex;gap:6px;margin-top:12px}.pmodes button{flex:1;padding:4px;font-size:.85rem}
+.pring{position:relative;width:210px;margin:16px auto}
+.pring svg{display:block;transform:rotate(-90deg)}
+.pring circle{fill:none;stroke-width:9}
+#pr{stroke:var(--acc);stroke-linecap:round;stroke-dasharray:100;transition:stroke-dashoffset .3s linear}
+[data-theme="dark"] #pr{stroke:#c2a36b}
+.ptime{position:absolute;inset:0;display:grid;place-content:center}
+#pt{font-size:2.8rem;font-weight:800;line-height:1.2;font-variant-numeric:tabular-nums}
+.pacts{display:flex;gap:8px;justify-content:center}.pacts button{padding:8px 16px}
+#pc #ps{background:var(--acc);border-color:var(--acc);color:#fff;min-width:110px}
+#pn{font-size:.85rem;margin-top:12px}
+#v{width:min(1100px,96vw);height:92vh;height:92dvh;max-width:none;max-height:none;padding:0;border:1px solid #c2a36b;border-radius:14px;overflow:hidden;background:var(--card);color:var(--fg)}
+#v[open]{display:flex;flex-direction:column}
+#v::backdrop{background:#0b0f1ab3}
+.vbar{display:flex;align-items:center;gap:8px;padding:10px 12px;border-bottom:1px solid var(--line)}
+.vbar strong{flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.vbar a,.vbar button{font-size:.85rem;border:1px solid var(--line);border-radius:8px;padding:6px 12px;white-space:nowrap}
+#v p{font-size:.8rem;padding:4px 12px;margin:0}
+#vf{flex:1;width:100%;border:0;background:#fff}
+html:has(#v[open]){overflow:hidden}
+.hact{display:flex;gap:8px;align-items:center}
+#th{border-radius:8px;padding:9px 16px;white-space:nowrap}
+:root[data-theme="dark"]{--bg:#121724;--card:#1b2233;--fg:#ece6d8;--mute:#adb3c2;--acc:#9c3f4e;--line:#333d55;color-scheme:dark}
+[data-theme="dark"] header{background:#161c2bf2;border-color:var(--line)}
+[data-theme="dark"] .menu a:hover{background:#2a3349}
+[data-theme="dark"] .hero{background:linear-gradient(225deg,#1d2436,#161c2b);box-shadow:0 24px 60px #0006}
+[data-theme="dark"] .eyebrow{color:#d2b47c}
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20200%22%20width%3D%22512%22%20height%3D%22512%22%3E%3Crect%20width%3D%22200%22%20height%3D%22200%22%20rx%3D%2244%22%20fill%3D%22%231f2a44%22/%3E%0A%3Cpath%20d%3D%22M40%2038%20L78%2058%20Q100%2048%20122%2058%20L160%2038%20L156%20112%20Q154%20160%20100%20178%20Q46%20160%2044%20112%20Z%22%20fill%3D%22%23c2a36b%22/%3E%0A%3Ccircle%20cx%3D%2274%22%20cy%3D%2296%22%20r%3D%2229%22%20fill%3D%22%23f7f1e3%22/%3E%3Ccircle%20cx%3D%22126%22%20cy%3D%2296%22%20r%3D%2229%22%20fill%3D%22%23f7f1e3%22/%3E%0A%3Ccircle%20cx%3D%2276%22%20cy%3D%2297%22%20r%3D%2213%22%20fill%3D%22%231a1f30%22/%3E%3Ccircle%20cx%3D%22124%22%20cy%3D%2297%22%20r%3D%2213%22%20fill%3D%22%231a1f30%22/%3E%0A%3Ccircle%20cx%3D%2281%22%20cy%3D%2292%22%20r%3D%224%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22129%22%20cy%3D%2292%22%20r%3D%224%22%20fill%3D%22%23fff%22/%3E%0A%3Cpath%20d%3D%22M100%20112%20L112%20128%20L100%20146%20L88%20128%20Z%22%20fill%3D%22%237a2e3a%22/%3E%3C/svg%3E">
+</head>
+<body style="margin:0">
+<header><div class="w">
+<div class="brand"><button id="owl" type="button" aria-label="البومة تغمز"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="52" height="52" aria-hidden="true"><rect width="200" height="200" rx="44" fill="#1f2a44"/>
+<path d="M40 38 L78 58 Q100 48 122 58 L160 38 L156 112 Q154 160 100 178 Q46 160 44 112 Z" fill="#c2a36b"/>
+<g class="eye l"><circle cx="74" cy="96" r="29" fill="#f7f1e3"/><g class="pu"><circle cx="76" cy="97" r="13" fill="#1a1f30"/><circle cx="81" cy="92" r="4" fill="#fff"/></g></g><g class="eye r"><circle cx="126" cy="96" r="29" fill="#f7f1e3"/><g class="pu"><circle cx="124" cy="97" r="13" fill="#1a1f30"/><circle cx="129" cy="92" r="4" fill="#fff"/></g></g><path d="M100 112 L112 128 L100 146 L88 128 Z" fill="#7a2e3a"/></svg></button><div><h1 dir="ltr">OWL</h1><small>مواقع وأدوات مجانية</small></div></div>
+<div class="menu"><a href="#home">الرئيسية</a><a href="#packs">الباقات</a><a href="#sites">المواقع</a></div>
+<div class="hact"><button id="who" type="button" title="تغيير الاسم" hidden></button><button id="th" type="button">🌙 داكن</button><a class="cta" href="#helper">رشّحلي موقع</a></div>
+</div></header>
+<div class="w" id="home"><section class="hero">
+<div>
+<p class="eyebrow">دليلك للمذاكرة والشغل</p>
+<p class="title">دوّر أقل.<br>أنجز أكتر.</p>
+<p class="lead">مواقع وأدوات مجانية في مكان واحد. منصات المدرسين ممكن تكون باشتراك. اضغط النجمة عشان تحفظ الموقع في المفضلة.</p>
+<div class="acts"><a class="cta" href="#sites">تصفّح المواقع ←</a><a class="cta alt" href="#packs">شوف الباقات</a></div>
+<div class="chips"><a href="#sites">تعليم</a><a href="#sites">برمجة</a><a href="#sites">تصميم</a><a href="#sites">مكتب</a><a href="#sites">كتب</a></div>
+</div>
+<div class="slides"><div class="feature"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="300" height="300" aria-hidden="true"><rect width="200" height="200" rx="44" fill="#1f2a44"/>
+<path d="M40 38 L78 58 Q100 48 122 58 L160 38 L156 112 Q154 160 100 178 Q46 160 44 112 Z" fill="#c2a36b"/>
+<g ><circle cx="74" cy="96" r="29" fill="#f7f1e3"/><g ><circle cx="76" cy="97" r="13" fill="#1a1f30"/><circle cx="81" cy="92" r="4" fill="#fff"/></g></g><g ><circle cx="126" cy="96" r="29" fill="#f7f1e3"/><g ><circle cx="124" cy="97" r="13" fill="#1a1f30"/><circle cx="129" cy="92" r="4" fill="#fff"/></g></g><path d="M100 112 L112 128 L100 146 L88 128 Z" fill="#7a2e3a"/></svg><div><p>ثانوية عامة • المنهج المصري</p><p class="title">ذاكر بذكاء</p><p>منصات ومصادر للمنهج المصري متجمعة في باقة «طالب ثانوي».</p></div></div>
+<div class="feature work"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="300" height="300" aria-hidden="true"><rect width="200" height="200" rx="44" fill="#1f2a44"/>
+<path d="M40 38 L78 58 Q100 48 122 58 L160 38 L156 112 Q154 160 100 178 Q46 160 44 112 Z" fill="#c2a36b"/>
+<g ><circle cx="74" cy="96" r="29" fill="#f7f1e3"/><g ><circle cx="76" cy="97" r="13" fill="#1a1f30"/><circle cx="81" cy="92" r="4" fill="#fff"/></g></g><g ><circle cx="126" cy="96" r="29" fill="#f7f1e3"/><g ><circle cx="124" cy="97" r="13" fill="#1a1f30"/><circle cx="129" cy="92" r="4" fill="#fff"/></g></g><path d="M100 112 L112 128 L100 146 L88 128 Z" fill="#7a2e3a"/></svg><div><p>شغل ومكتب • ملفات وسيرة ذاتية</p><p class="title">اشتغل أسرع</p><p>أدوات للملفات والشغل اليومي متجمعة في باقة «الموظف».</p></div></div></div>
+</section></div>
+<main class="w" dir="rtl" lang="ar">
+<h2 id="packs">باقات تساعدك تختار</h2>
+<button id="h" aria-controls="box" aria-expanded="true">إخفاء الباقات</button>
+<div id="box"><p>إنت عايز تعمل إيه؟ اختار باقة وهتظهر لك المواقع المناسبة.</p>
+<div id="p"></div>
+</div>
+<h2 id="helper">مساعد الاختيار</h2><p>اكتب إنت عايز تعمل إيه، وأنا أرشحلك المناسب.</p>
+<form id="af"><input id="aq" placeholder="مثلًا: عايز أصمم لوجو" aria-label="إنت عايز تعمل إيه" required maxlength="300">
+<button id="ago">رشّحلي</button></form>
+<p id="am" role="status"></p><ul id="al"></ul>
+<h2 id="sites">كل المواقع</h2>
+<input id="q" type="search" placeholder="ابحث: ترجمة، PDF، برمجة..." aria-label="بحث">
+<nav id="t"></nav>
+<div id="g"></div><p id="e" hidden></p>
+</main>
+<footer><div dir="ltr">powered by zyad abdu ismail</div><div>الملكية الفكرية محفوظة للمالك</div></footer>
+<div id="qc" role="dialog" aria-label="اقتباس من الكتب" hidden><div aria-live="polite"><p id="qt"></p><small id="qa"></small></div><button id="qn" type="button">اقتباس تاني</button><button id="qx" type="button">إغلاق</button></div>
+<button id="qb" type="button" aria-label="اقتباس من الكتب" title="اقتباس من الكتب" aria-expanded="false" aria-controls="qc"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-1.6-5-2-9-1.5v14c4-.5 7-.1 9 1.5 2-1.6 5-2 9-1.5v-14c-4-.5-7-.1-9 1.5z"/><path d="M12 6v14"/></svg></button>
+<dialog id="v" aria-labelledby="vt">
+<div class="vbar"><strong id="vt"></strong><a id="vo" target="_blank" rel="noopener noreferrer">فتح في المتصفح ↗</a><button id="vx" type="button">إغلاق ✕</button></div>
+<p>لو الصفحة فضلت فاضية أو ظهر خطأ، يبقى الموقع ده مانع العرض جوه مواقع تانية. افتحه من «فتح في المتصفح».</p>
+<iframe id="vf" title="عرض الموقع" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox allow-downloads allow-modals"></iframe>
+</dialog>
+<div id="pc" role="dialog" aria-label="مؤقت بومودورو" hidden>
+<div class="phead"><span>مؤقت بومودورو</span><button id="px" type="button" aria-label="إغلاق المؤقت">✕</button></div>
+<div class="pmodes"><button type="button" data-m="0">تركيز 25</button><button type="button" data-m="1">راحة 5</button><button type="button" data-m="2">راحة 15</button></div>
+<div class="pring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="54" stroke="var(--line)"/><circle id="pr" cx="60" cy="60" r="54" pathLength="100"/></svg>
+<div class="ptime"><div id="pt" dir="ltr">25:00</div><small id="pl"></small></div></div>
+<div class="pacts"><button id="ps" type="button">ابدأ</button><button id="pz" type="button">إعادة</button><button id="pk" type="button">تخطّي</button></div>
+<p id="pn" role="status"></p>
+</div>
+<button id="pb" type="button" aria-label="مؤقت بومودورو" title="مؤقت بومودورو" aria-expanded="false" aria-controls="pc">⏱</button>
+<dialog id="lg" aria-labelledby="lh">
+<div class="emo" aria-hidden="true"><span style="top:8%;left:10%;animation-delay:-0.0s">📚</span><span style="top:10%;left:82%;animation-delay:-0.6s">💻</span><span style="top:30%;left:6%;animation-delay:-1.2s">🎨</span><span style="top:28%;left:86%;animation-delay:-1.8s">🚀</span><span style="top:52%;left:12%;animation-delay:-2.4s">✨</span><span style="top:55%;left:86%;animation-delay:-3.0s">🎯</span><span style="top:76%;left:7%;animation-delay:-3.6s">💡</span><span style="top:78%;left:86%;animation-delay:-4.2s">⏱️</span><span style="top:90%;left:28%;animation-delay:-4.8s">🎓</span><span style="top:90%;left:68%;animation-delay:-5.4s">⭐</span></div>
+<form class="lcard" id="lf">
+<div class="lowl" aria-hidden="true">🦉</div>
+<h2 id="lh">أهلًا بيك في OWL</h2>
+<p>اكتب اسمك ويلا نبدأ 👋</p>
+<input id="ln" placeholder="اسمك" aria-label="اسمك" maxlength="30" required pattern=".*\S.*" autocomplete="given-name" autofocus>
+<button>دخول 🚀</button>
+<p><small style="color:#e9e2d2">اسمك ووقت دخولك بيتسجّلوا عند صاحب الموقع.</small></p>
+</form>
+</dialog>
+<script>
+const B=[{"c": "تعليم", "n": "أكاديمية خان", "u": "https://ar.khanacademy.org", "d": "دروس رياضيات وعلوم بالعربي"}, {"c": "تعليم", "n": "إدراك", "u": "https://www.edraak.org", "d": "دورات عربية أونلاين"}, {"c": "تعليم", "n": "بنك المعرفة المصري", "u": "https://www.ekb.eg", "d": "مصادر علمية للمصريين"}, {"c": "تعليم", "n": "ويكيبيديا", "u": "https://ar.wikipedia.org", "d": "موسوعة حرة"}, {"c": "تعليم", "n": "جيوجبرا", "u": "https://www.geogebra.org", "d": "رسم هندسي ورياضي"}, {"c": "برمجة", "n": "freeCodeCamp", "u": "https://www.freecodecamp.org", "d": "تعلم البرمجة بالتطبيق"}, {"c": "برمجة", "n": "CS50", "u": "https://cs50.harvard.edu/x", "d": "مقدمة علوم الحاسب من هارفارد"}, {"c": "برمجة", "n": "Scratch", "u": "https://scratch.mit.edu", "d": "برمجة للأطفال"}, {"c": "برمجة", "n": "Code.org", "u": "https://code.org", "d": "أساسيات البرمجة"}, {"c": "تصميم ومونتاج", "n": "GIMP", "u": "https://www.gimp.org", "d": "تعديل الصور (برنامج)"}, {"c": "تصميم ومونتاج", "n": "Inkscape", "u": "https://inkscape.org", "d": "رسم فيكتور ولوجوهات"}, {"c": "تصميم ومونتاج", "n": "Krita", "u": "https://krita.org", "d": "رسم رقمي"}, {"c": "تصميم ومونتاج", "n": "Blender", "u": "https://www.blender.org", "d": "ثلاثي الأبعاد ومونتاج"}, {"c": "تصميم ومونتاج", "n": "Audacity", "u": "https://www.audacityteam.org", "d": "تعديل الصوت"}, {"c": "تصميم ومونتاج", "n": "Google Fonts", "u": "https://fonts.google.com", "d": "خطوط عربية وإنجليزية"}, {"c": "تصميم ومونتاج", "n": "Openverse", "u": "https://openverse.org", "d": "صور وأصوات برخص مفتوحة"}, {"c": "شغل ومكتب", "n": "LibreOffice", "u": "https://ar.libreoffice.org", "d": "بديل مجاني لبرامج الأوفيس"}, {"c": "شغل ومكتب", "n": "PDF24", "u": "https://tools.pdf24.org", "d": "دمج وتحويل وضغط PDF"}, {"c": "شغل ومكتب", "n": "draw.io", "u": "https://app.diagrams.net", "d": "رسم المخططات"}, {"c": "شغل ومكتب", "n": "Europass", "u": "https://europass.europa.eu", "d": "عمل سيرة ذاتية"}, {"c": "أدوات", "n": "ترجمة جوجل", "u": "https://translate.google.com", "d": "ترجمة النصوص"}, {"c": "أدوات", "n": "Squoosh", "u": "https://squoosh.app", "d": "ضغط الصور"}, {"c": "أدوات", "n": "PairDrop", "u": "https://pairdrop.net", "d": "نقل ملفات بين الأجهزة"}, {"c": "أدوات", "n": "7-Zip", "u": "https://www.7-zip.org", "d": "فك وضغط الملفات"}, {"c": "أدوات", "n": "VLC", "u": "https://www.videolan.org", "d": "تشغيل أي فيديو"}, {"c": "أدوات", "n": "KeePass", "u": "https://keepass.info", "d": "حفظ كلمات السر"}, {"c": "أدوات", "n": "Firefox", "u": "https://www.mozilla.org/firefox", "d": "متصفح"}, {"c": "أدوات", "n": "OpenStreetMap", "u": "https://www.openstreetmap.org", "d": "خرائط"}, {"c": "كتب وثقافة", "n": "أرشيف الإنترنت", "u": "https://archive.org", "d": "كتب وفيديوهات ونسخ مواقع"}, {"c": "كتب وثقافة", "n": "مشروع جوتنبرج", "u": "https://www.gutenberg.org", "d": "كتب ملكية عامة"}, {"c": "كتب وثقافة", "n": "LibriVox", "u": "https://librivox.org", "d": "كتب مسموعة"}, {"c": "كتب وثقافة", "n": "Google Arts & Culture", "u": "https://artsandculture.google.com", "d": "جولات في المتاحف"}, {"c": "كتب وثقافة", "n": "NASA", "u": "https://www.nasa.gov", "d": "أخبار وصور الفضاء"}, {"c": "ترفيه", "n": "Lichess", "u": "https://lichess.org", "d": "شطرنج أونلاين"}, {"c": "ثانوية عامة", "n": "المكتبة الرقمية للوزارة", "u": "https://ellibrary.moe.gov.eg", "d": "محتوى تعليمي من وزارة التربية والتعليم"},{"c": "ثانوية عامة", "n": "حصص مصر", "u": "https://www.hesas.eg", "d": "دروس إلكترونية للمنهج المصري"},{"c": "ثانوية عامة", "n": "بوابة المناهج", "u": "https://lms.ekb.eg", "d": "مناهج على بنك المعرفة"},{"c": "ثانوية عامة", "n": "قناة مدرستنا", "u": "https://www.youtube.com/c/EgyptianEducational", "d": "شرح بالفيديو من القناة التعليمية"},{"c": "ثانوية عامة", "n": "موقع وزارة التربية والتعليم", "u": "https://moe.gov.eg", "d": "أخبار ونماذج استرشادية"}, {"c": "ثانوية عامة", "n": "بسطتهالك", "u": "https://bassthalk.com", "d": "منصة ثانوية · قد تكون مدفوعة"},{"c": "ثانوية عامة", "n": "خالد صقر", "u": "https://khaled-sakr.com", "d": "منصة مدرس · قد تكون مدفوعة"},{"c": "ثانوية عامة", "n": "عبد الجواد", "u": "https://abdelgawad-ac.com", "d": "رياضيات ثانوي · قد تكون مدفوعة"},{"c": "ثانوية عامة", "n": "More English - مي مجدي", "u": "https://more-english.net", "d": "إنجليزي · قد تكون مدفوعة"}, {"c": "ثانوية عامة", "n": "انجلشاوي", "u": "https://www.mrenglishawy.com/ar", "d": "إنجليزي · قد تكون مدفوعة"},{"c": "ثانوية عامة", "n": "حسام موافي", "u": "https://hussammwafy.com", "d": "رياضيات · قد تكون مدفوعة"},{"c": "ثانوية عامة", "n": "الشربيني أكاديمي", "u": "https://sherbeniacademy.com", "d": "عمر الشربيني · قد تكون مدفوعة"},{"c": "ثانوية عامة", "n": "جوزيف عادل", "u": "https://drjosephadel.com", "d": "منصة مدرس · قد تكون مدفوعة"}];let S=B,cat="الكل",fav=[];
+const P={
+"طالب ثانوي":["المنهج المصري",["انجلشاوي","حسام موافي","الشربيني أكاديمي","جوزيف عادل","بسطتهالك","خالد صقر","عبد الجواد","More English - مي مجدي","المكتبة الرقمية للوزارة", "حصص مصر", "بوابة المناهج", "قناة مدرستنا", "موقع وزارة التربية والتعليم", "بنك المعرفة المصري"]],
+"الطالب":["مذاكرة وبحث",["أكاديمية خان","بنك المعرفة المصري","ويكيبيديا","جيوجبرا","إدراك","PDF24"]],
+"المبرمج المبتدئ":["تتعلم من الصفر",["CS50","freeCodeCamp","Code.org","Scratch"]],
+"المصمم":["صور ولوجو وفيديو",["GIMP","Inkscape","Krita","Blender","Audacity","Google Fonts","Openverse"]],
+"الموظف":["ملفات وشغل يومي",["LibreOffice","PDF24","draw.io","ترجمة جوجل","7-Zip"]],
+"الباحث عن شغل":["سيرة ذاتية ومهارات",["Europass","إدراك","LibreOffice","PDF24"]],
+"القارئ":["كتب وثقافة",["مشروع جوتنبرج","LibriVox","أرشيف الإنترنت","Google Arts & Culture","ويكيبيديا"]]
+};
+try{fav=JSON.parse(localStorage.getItem("fav"))||[]}catch(e){}
+const $=i=>document.getElementById(i);
+function el(t,x){const n=document.createElement(t);if(x)n.textContent=x;return n}
+function draw(){
+ $("t").replaceChildren(...["الكل","المفضلة",...new Set(S.map(s=>s.c))].map(c=>{const b=el("button",c);b.setAttribute("aria-pressed",c===cat);b.onclick=()=>{cat=c;draw()};return b}));
+ $("p").replaceChildren(...Object.entries(P).map(([k,[h,l]])=>{const b=el("button",k);b.append(el("small",h+" · "+l.length+" مواقع"));b.setAttribute("aria-pressed",k===cat);b.onclick=()=>{cat=k===cat?"الكل":k;$("q").value="";draw()};return b}));
+ const q=$("q").value.trim().toLowerCase();
+ const list=S.filter(s=>(cat==="الكل"||(P[cat]?P[cat][1].includes(s.n):cat==="المفضلة"?fav.includes(s.u):s.c===cat))&&(s.n+" "+s.d+" "+s.c).toLowerCase().includes(q));
+ $("g").replaceChildren(...list.map(s=>{const c=el("article"),d=el("div"),a=el("a",s.n),on=fav.includes(s.u),b=el("button",on?"★":"☆");
+  if(/^https:\/\//.test(s.u))a.href=s.u;a.target="_blank";a.rel="noopener noreferrer";d.append(a,el("small",s.d));
+  b.className="s";b.setAttribute("aria-label","مفضلة "+s.n);b.setAttribute("aria-pressed",on);
+  b.onclick=()=>{fav=on?fav.filter(u=>u!==s.u):[...fav,s.u];try{localStorage.setItem("fav",JSON.stringify(fav))}catch(e){}draw()};
+  c.append(d,b);
+  return c}));
+ $("e").hidden=list.length>0;$("e").textContent=cat==="المفضلة"&&!q?"لسه مفيش مفضلة. اضغط ☆ جنب أي موقع.":"مفيش نتائج. جرّب كلمة تانية أو اختار «الكل».";
+}
+function show(v){$("box").hidden=!v;$("h").textContent=v?"إخفاء الباقات":"إظهار الباقات";$("h").setAttribute("aria-expanded",v)}
+$("h").onclick=()=>{const v=$("box").hidden;show(v);try{localStorage.setItem("packs",v?"1":"0")}catch(e){}};
+try{show(localStorage.getItem("packs")!=="0")}catch(e){}
+$("q").oninput=draw;draw();
+const owl=document.getElementById("owl");
+owl.onclick=()=>{owl.classList.remove("wink");void owl.offsetWidth;owl.classList.add("wink");setTimeout(()=>owl.classList.remove("wink"),700)};
+const K=[[/ثانوي|منهج|مدرس|معلم|حصص|كورس/,["المكتبة الرقمية للوزارة","حصص مصر","قناة مدرستنا","بوابة المناهج"]],[/صور|لوجو|شعار|تصميم|رسم/,["GIMP","Inkscape","Krita"]],[/فيديو|مونتاج/,["Blender","VLC"]],[/صوت|بودكاست/,["Audacity"]],
+[/برمج|كود|مواقع|تطبيق/,["freeCodeCamp","CS50","Code.org"]],[/طفل|أطفال|اطفال/,["Scratch","Code.org"]],[/pdf|بي دي اف/i,["PDF24"]],
+[/سيرة|cv|وظيف|شغل/i,["Europass","LibreOffice"]],[/ترجم|انجليزي|إنجليزي|لغة/,["ترجمة جوجل"]],[/رياض|هندسة|جبر|مذاكر|دراس/,["أكاديمية خان","جيوجبرا","بنك المعرفة المصري"]],
+[/بحث|معلوم/,["ويكيبيديا","بنك المعرفة المصري"]],[/دورة|دورات|كورس/,["إدراك","أكاديمية خان"]],[/كتاب|كتب|رواي|قراء|اقرا|أقرأ/,["مشروع جوتنبرج","أرشيف الإنترنت","LibriVox"]],
+[/ملف|نقل|ابعت/,["PairDrop","7-Zip"]],[/باسورد|كلمة.*(سر|مرور)/,["KeePass"]],[/خريط|طريق|مكان/,["OpenStreetMap"]],[/وورد|اكسل|إكسل|عرض تقديمي|مكتب/,["LibreOffice"]],[/شطرنج|لعب/,["Lichess"]],[/مخطط|فلو/,["draw.io"]],[/فضاء|فلك/,["NASA"]]];
+let ai=null;(async()=>{ai=await window.claude?.use("sample")})();
+function local(q){const n=K.filter(([r])=>r.test(q)).flatMap(x=>x[1]);return [...new Set(n)].slice(0,4)}
+function result(names,text){const found=names.map(n=>S.find(s=>s.n===n)).filter(Boolean);
+ $("am").textContent=found.length?text:"ملقتش ترشيح مناسب. جرّب توصف طلبك بشكل تاني، مثلًا: ترجمة، صور، برمجة.";
+ $("al").replaceChildren(...found.map(s=>{const li=el("li"),a=el("a",s.n);if(/^https:\/\//.test(s.u))a.href=s.u;a.target="_blank";a.rel="noopener noreferrer";li.append(a,el("small",s.d));return li}))}
+$("af").onsubmit=async e=>{e.preventDefault();const q=$("aq").value.trim();if(!q)return;
+ if(ai){$("ago").disabled=true;$("am").textContent="بفكر...";$("al").replaceChildren();
+  try{const r=await ai.json("أنت مساعد في موقع OWL. رشّح حتى 4 مواقع من القائمة فقط تناسب طلب المستخدم. أعد JSON فقط بالشكل {\"reply\":\"جملة قصيرة بالعامية المصرية\",\"names\":[\"الاسم كما في القائمة\"]}. لو لا يوجد مناسب أعد names فارغة.\nالقائمة:\n"+S.map(s=>s.n+" - "+s.d).join("\n")+"\nطلب المستخدم: "+q);
+   result(Array.isArray(r?.names)?r.names:[],String(r?.reply||"دي ترشيحاتي:"));return}
+  catch(x){}finally{$("ago").disabled=false}}
+ result(local(q),"دي ترشيحاتي:")};
+try{localStorage.removeItem("used")}catch(e){}
+const Q=[["على قَدْرِ أهلِ العَزْمِ تأتي العَزائِمُ، وتأتي على قَدْرِ الكِرامِ المَكارمُ","المتنبي، ديوانه"],
+["وتَعْظُمُ في عينِ الصّغيرِ صِغارُها، وتَصْغُرُ في عين العَظيمِ العَظائِمُ","المتنبي، ديوانه"],
+["إذا غامَرْتَ في شَرَفٍ مَرُومِ، فَلا تَقنَعْ بما دونَ النّجومِ","المتنبي، ديوانه"],
+["فطَعْمُ المَوْتِ في أمْرٍ حَقِيرٍ، كطَعْمِ المَوْتِ في أمْرٍ عَظيمِ","المتنبي، ديوانه"],
+["وكم من عائِبٍ قوْلاً صَحيحاً، وآفَتُهُ مِنَ الفَهْمِ السّقيمِ","المتنبي، ديوانه"],
+["الخَيْلُ وَاللّيْلُ وَالبَيْداءُ تَعرِفُني، وَالسّيفُ وَالرّمحُ والقرْطاسُ وَالقَلَمُ","المتنبي، ديوانه"],
+["إذا رَأيْتَ نُيُوبَ اللّيْثِ بارِزَةً، فَلا تَظُنّنّ أنّ اللّيْثَ يَبْتَسِمُ","المتنبي، ديوانه"],
+["ما كلُّ ما يَتَمَنّى المَرْءُ يُدْرِكُهُ، تجرِي الرّياحُ بمَا لا تَشتَهي السّفُنُ","المتنبي، ديوانه"],
+["الرّأيُ قَبلَ شَجاعةِ الشّجْعانِ، هُوَ أوّلٌ وَهيَ المَحَلُّ الثّاني","المتنبي، ديوانه"],
+["ذو العَقلِ يَشقَى في النّعيمِ بعَقْلِهِ، وَأخو الجَهالَةِ في الشّقاوَةِ يَنعَمُ","المتنبي، ديوانه"],
+["لا يَسلَمُ الشّرَفُ الرّفيعُ منَ الأذى، حتى يُرَاقَ عَلى جَوَانِبِهِ الدّمُ","المتنبي، ديوانه"],
+["إذا أنتَ أكْرَمتَ الكَريمَ مَلَكْتَهُ، وَإنْ أنْتَ أكْرَمتَ اللّئيمَ تَمَرّدَا","المتنبي، ديوانه"],
+["لَوْلا المَشَقّةُ سَادَ النّاسُ كُلُّهُمُ، ألجُودُ يُفْقِرُ وَالإقدامُ قَتّالُ","المتنبي، ديوانه"],
+["أعَزُّ مَكانٍ في الدُّنَى سَرْجُ سابحٍ، وَخَيرُ جَليسٍ في الزّمانِ كِتابُ","المتنبي، ديوانه"],
+["وَإذا كانَتِ النّفُوسُ كِباراً، تَعِبَتْ في مُرادِها الأجْسامُ","المتنبي، ديوانه"],
+["وَإذا لم يَكُنْ مِنَ المَوْتِ بُدٌّ، فَمِنَ العَجْزِ أنْ تكُونَ جَبَانَا","المتنبي، ديوانه"],
+["وَمن نكَدِ الدّنْيَا على الحُرّ أنْ يَرَى، عَدُوّاً لَهُ ما من صَداقَتِهِ بُدُّ","المتنبي، ديوانه"],
+["بذا قَضَتِ الأيّامُ ما بَينَ أهْلِهَا، مَصائِبُ قَوْمٍ عِندَ قَوْمٍ فَوَائِدُ","المتنبي، ديوانه"],
+["وَلم أرَ في عُيُوبِ النّاسِ شَيْئاً، كَنَقصِ القادِرِينَ على التّمَامِ","المتنبي، ديوانه"],
+["أُعِيذُها نَظَراتٍ مِنْكَ صادِقَةً، أن تحسَبَ الشّحمَ فيمن شحمُهُ وَرَمُ","المتنبي، ديوانه"],
+["وَمَا انتِفَاعُ أخي الدّنْيَا بِنَاظِرِهِ، إذا اسْتَوَتْ عِنْدَهُ الأنْوَارُ وَالظُّلَمُ","المتنبي، ديوانه"],
+["أنَا الذي نَظَرَ الأعْمَى إلى أدَبي، وَأسْمَعَتْ كَلِماتي مَنْ بهِ صَمَمُ","المتنبي، ديوانه"],
+["ستُبدي لكَ الأيّامُ ما كنتَ جاهِلاً، ويأتيكَ بالأخبارِ مَن لم تُزَوّدِ","طرفة بن العبد، ديوانه"],
+["وظُلْمُ ذَوِي القُرْبَى أشَدُّ مَضَاضَةً، على المَرْءِ من وَقْعِ الحُسامِ المُهَنّدِ","طرفة بن العبد، ديوانه"],
+["لَعَمرُكَ ما الأيّامُ إلّا مُعارَةٌ، فما اسطَعتَ من مَعروفِها فَتَزَوّدِ","طرفة بن العبد، ديوانه"],
+["ومَنْ هابَ أسْبابَ المَنايا يَنَلْنَهُ، وإنْ يَرْقَ أسْبابَ السّماءِ بسُلّمِ","زهير بن أبي سلمى، ديوانه"],
+["ومَنْ يَجعَلِ المَعروفَ من دونِ عِرضِهِ، يَفِرْهُ ومَن لا يَتّقِ الشّتمَ يُشتَمِ","زهير بن أبي سلمى، ديوانه"],
+["ومَنْ يَكُ ذا فَضْلٍ فَيَبْخَلْ بفَضْلِهِ، على قَوْمِهِ يُسْتَغْنَ عنهُ ويُذْمَمِ","زهير بن أبي سلمى، ديوانه"],
+["ومَهما تكنْ عندَ امرِىءٍ من خَليقَةٍ، وإن خالَها تَخفَى على النّاسِ تُعلَمِ","زهير بن أبي سلمى، ديوانه"],
+["وأعْلَمُ ما في اليَوْمِ والأمْسِ قَبْلَهُ، ولكِنّني عن عِلْمِ ما في غَدٍ عَمِ","زهير بن أبي سلمى، ديوانه"],
+["ومَن لم يُصانِعْ في أُمورٍ كَثيرَةٍ، يُضَرَّسْ بأنيابٍ ويُوطَأ بمَنسِمِ","زهير بن أبي سلمى، ديوانه"],
+["ألا كلُّ شيءٍ ما خلا اللهَ باطلُ، وكلُّ نعيمٍ لا محالةَ زائلُ","لبيد بن ربيعة، ديوانه"],
+["وما المرء إلا كالشهاب وضوئه، يحور رمادا بعد إذ هو ساطع","لبيد بن ربيعة، ديوانه"],
+["ذهب الذين يعاش في أكنافهم، وبقيت في خلف كجلد الأجرب","لبيد بن ربيعة، ديوانه"],
+["واكذب النفس إذا حدثتها، إن صدق النفس يزري بالأمل","لبيد بن ربيعة، ديوانه"],
+["دَعِ الأيّامَ تَفعَلُ ما تَشاءُ، وَطِب نَفساً إِذا حَكَمَ القَضاءُ","الإمام الشافعي، ديوانه المنسوب إليه"],
+["نَعيبُ زَمانَنا وَالعَيبُ فينا، وَما لِزَمانِنا عَيبٌ سِوانا","الإمام الشافعي، ديوانه المنسوب إليه"],
+["ما في المُقامِ لِذي عَقلٍ وَذي أَدَبِ، مِن راحَةٍ فَدَعِ الأَوطانَ وَاِغتَرِبِ","الإمام الشافعي، ديوانه المنسوب إليه"],
+["إِنّي رَأَيتُ وُقوفَ الماءِ يُفسِدُهُ، إِن ساحَ طابَ وَإِن لَم يَجرِ لَم يَطِبِ","الإمام الشافعي، ديوانه المنسوب إليه"],
+["وَعَينُ الرِضا عَن كُلِّ عَيبٍ كَليلَةٌ، وَلَكِنَّ عَينَ السُخطِ تُبدي المَساوِيا","الإمام الشافعي، ديوانه المنسوب إليه"],
+["شَكَوتُ إِلى وَكيعٍ سوءَ حِفظي، فَأَرشَدَني إِلى تَركِ المَعاصي","الإمام الشافعي، ديوانه المنسوب إليه"],
+["تَعَلَّم فَلَيسَ المَرءُ يولَدُ عالِماً، وَلَيسَ أَخو عِلمٍ كَمَن هُوَ جاهِلُ","الإمام الشافعي، ديوانه المنسوب إليه"],
+["بِقَدرِ الكَدِّ تُكتَسَبُ المَعالي، وَمَن طَلَبَ العُلا سَهِرَ اللَيالي","الإمام الشافعي، ديوانه المنسوب إليه"],
+["ضاقَت فَلَمّا اِستَحكَمَت حَلَقاتُها، فُرِجَت وَكُنتُ أَظُنُّها لا تُفرَجُ","الإمام الشافعي، ديوانه المنسوب إليه"],
+["سيذكرني قومي إذا جد جدهم، وفي الليلة الظلماء يفتقد البدر","أبو فراس الحمداني، ديوانه"],
+["ونحن أناس لا توسط عندنا، لنا الصدر دون العالمين أو القبر","أبو فراس الحمداني، ديوانه"],
+["تهون علينا في المعالي نفوسنا، ومن خطب الحسناء لم يغلها المهر","أبو فراس الحمداني، ديوانه"],
+["زيادةُ المرءِ في دنياه نقصانُ، وربحُه غيرَ محضِ الخيرِ خُسرانُ","أبو الفتح البستي، عنوان الحكم"],
+["أحسن إلى الناس تستعبد قلوبهم، فطالما استعبد الإنسان إحسان","أبو الفتح البستي، عنوان الحكم"],
+["يا خادم الجسم كم تشقى بخدمته، أتطلب الربح فيما فيه خسران","أبو الفتح البستي، عنوان الحكم"],
+["أقبل على النفس واستكمل فضائلها، فأنت بالنفس لا بالجسم إنسان","أبو الفتح البستي، عنوان الحكم"],
+["من يزرع الشر يحصد في عواقبه، ندامة ولحصد الزرع إبان","أبو الفتح البستي، عنوان الحكم"],
+["من استشار صروف الدهر قام له، على حقيقة طبع الدهر برهان","أبو الفتح البستي، عنوان الحكم"],
+["ورافق الرفق في كل الأمور فلم، يندم رفيق ولم يذممه إنسان","أبو الفتح البستي، عنوان الحكم"],
+["دع التكاسل في الخيرات تطلبها، فليس يسعد بالخيرات كسلان","أبو الفتح البستي، عنوان الحكم"],
+["لا تحسبن سرورا دائما أبدا، من سره زمن ساءته أزمان","أبو الفتح البستي، عنوان الحكم"],
+["لا تستشر غير ندب حازم يقظ، قد استوى فيه إسرار وإعلان","أبو الفتح البستي، عنوان الحكم"],
+["وكن على الدهر معوانا لذي أمل، يرجو نداك فإن الحر معوان","أبو الفتح البستي، عنوان الحكم"],
+["من كان للخير مناعا فليس له، على الحقيقة إخوان وأخدان","أبو الفتح البستي، عنوان الحكم"],
+["من جاد بالمال مال الناس قاطبة، إليه والمال للإنسان فتان","أبو الفتح البستي، عنوان الحكم"],
+["من سالم الناس يسلم من غوائلهم، وعاش وهو قرير العين جذلان","أبو الفتح البستي، عنوان الحكم"],
+["وقد طوفت في الآفاق حتى، رضيت من الغنيمة بالإياب","امرؤ القيس، ديوانه"],
+["صنت نفسي عما يدنس نفسي، وترفعت عن جدا كل جبس","البحتري، ديوانه"],
+["الظلم مؤذن بخراب العمران","ابن خلدون، المقدمة"],
+["الإنسان ابن عوائده ومألوفه لا ابن طبيعته ومزاجه","ابن خلدون، المقدمة"],
+["المغلوب مولع أبدا بالاقتداء بالغالب","ابن خلدون، المقدمة"],
+["الإنسان مدني بالطبع","ابن خلدون، المقدمة"],
+["الترف مفسد للخلق","ابن خلدون، المقدمة"],
+["العدوان على الناس في أموالهم ذاهب بآمالهم في تحصيلها","ابن خلدون، المقدمة"],
+["والكتابُ وعاءٌ مُلِىء علماً","الجاحظ، الحيوان"],
+["والكتابُ هو الجليسُ الذي لا يُطريك","الجاحظ، الحيوان"],
+["لا آفة على العلوم وأهلها أضر من الدخلاء فيها","ابن حزم، الأخلاق والسير"],
+["لذة العاقل بتمييزه ولذة العالم بعلمه","ابن حزم، الأخلاق والسير"],
+["باذل نفسه في عرض دنيا كبائع الياقوت بالحصى","ابن حزم، الأخلاق والسير"],
+["العاقل لا يرى لنفسه ثمنا إلا الجنة","ابن حزم، الأخلاق والسير"],
+["من امتحن بالعجب فليفكر في عيوبه","ابن حزم، الأخلاق والسير"],
+["الحق لا يضاد الحق بل يوافقه ويشهد له","ابن رشد، فصل المقال"],
+["الحكمة هي صاحبة الشريعة والأخت الرضيعة","ابن رشد، فصل المقال"],
+["لا عقل لمن أغفله عن آخرته","ابن المقفع (منسوب إليه)، الأدب الصغير"],
+["على قلقٍ كأنّ الريحَ تحتي","المتنبي، ديوانه"],
+["نعد المشرفية والعوالي، وتقتلنا المنون بلا قتال","المتنبي، ديوانه"],
+["فإن تفق الأنام وأنت منهم، فإن المسك بعض دم الغزال","المتنبي، ديوانه"],
+["وإذا ما خلا الجبان بأرض، طلب الطعن وحده والنزالا","المتنبي، ديوانه"],
+["ومن صحب الدنيا طويلا تقلبت، على عينه حتى يرى صدقها كذبا","المتنبي، ديوانه"],
+["وليس يصح في الأفهام شيء، إذا احتاج النهار إلى دليل","المتنبي، ديوانه"],
+["إذا ساء فعل المرء ساءت ظنونه، وصدق ما يعتاده من توهم","المتنبي، ديوانه"],
+["وما قتل الأحرار كالعفو عنهم، ومن لك بالحر الذي يحفظ اليدا","المتنبي، ديوانه"],
+["وأتعب من ناداك من لا تجيبه، وأغيظ من عاداك من لا تشاكل","المتنبي، ديوانه"],
+["من يتق الله يحمد في عواقبه، ويكفه شر من عزوا ومن هانوا","أبو الفتح البستي، عنوان الحكم"],
+["حسب الفتى عقله خلا يعاشره، إذا تحاماه إخوان وخلان","أبو الفتح البستي، عنوان الحكم"],
+["هما رضيعا لبان حكمة وتقى، وساكنا وطن مال وطغيان","أبو الفتح البستي، عنوان الحكم"],
+["سئمت تكاليف الحياة ومن يعش، ثمانين حولا لا أبالك يسأم","زهير بن أبي سلمى، ديوانه"],
+["رأيت المنايا خبط عشواء من تصب، تمته ومن تخطىء يعمر فيهرم","زهير بن أبي سلمى، ديوانه"],
+["ومن لم يذد عن حوضه بسلاحه، يهدم ومن لا يظلم الناس يظلم","زهير بن أبي سلمى، ديوانه"],
+["أراك عصي الدمع شيمتك الصبر","أبو فراس الحمداني، ديوانه"],
+["ولا خير في دفع الردى بمذلة","أبو فراس الحمداني، ديوانه"],
+["يخاطبني السفيه بكل قبح، فأكره أن أكون له مجيبا","الإمام الشافعي، ديوانه المنسوب إليه"],
+["إذا المرء أفشى سره بلسانه، ولام عليه غيره فهو أحمق","الإمام الشافعي، ديوانه المنسوب إليه"],
+["سافر تجد عوضا عمن تفارقه، وانصب فإن لذيذ العيش في النصب","الإمام الشافعي، ديوانه المنسوب إليه"],
+["والأسد لولا فراق الأرض ما افترست، والسهم لولا فراق القوس لم يصب","الإمام الشافعي، ديوانه المنسوب إليه"]];
+let deck=[],last=-1;
+try{const d=JSON.parse(localStorage.getItem("qdeck"));if(Array.isArray(d.deck)){deck=d.deck.filter(i=>Q[i]);last=d.last}}catch(e){}
+function quote(){
+ if(!deck.length){deck=Q.map((_,i)=>i).sort(()=>Math.random()-.5);if(deck[deck.length-1]===last)deck.reverse()}
+ last=deck.pop();try{localStorage.setItem("qdeck",JSON.stringify({deck,last}))}catch(e){}$("qt").textContent="«"+Q[last][0]+"»";$("qa").textContent="— "+Q[last][1]}
+function openQ(v){$("qc").hidden=!v;$("qb").setAttribute("aria-expanded",v)}
+$("qb").onclick=()=>{quote();openQ(true)};
+$("qn").onclick=quote;
+$("qx").onclick=()=>{openQ(false);$("qb").focus()};
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("qc").hidden)$("qx").click()});
+function theme(d){document.documentElement.dataset.theme=d?"dark":"light";$("th").textContent=d?"☀️ فاتح":"🌙 داكن";$("th").setAttribute("aria-label",d?"رجوع للمظهر الفاتح":"تشغيل المظهر الداكن")}
+$("th").onclick=()=>{const d=document.documentElement.dataset.theme!=="dark";theme(d);try{localStorage.setItem("theme",d?"dark":"light")}catch(e){}};
+try{theme(localStorage.getItem("theme")==="dark")}catch(e){theme(false)}
+document.addEventListener("click",e=>{const a=e.target.closest("#g article a[href],#al a[href]");
+ if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();
+ $("vt").textContent=a.textContent;$("vo").href=a.href;$("vf").src=a.href;$("v").showModal()});
+$("vx").onclick=()=>$("v").close();
+$("v").onclose=()=>$("vf").removeAttribute("src");
+const PD=[1500,300,900],PL=["وقت التركيز","راحة قصيرة","راحة طويلة"],today=new Date().toDateString();
+let T={m:0,end:0,left:1500,n:0,day:today},ac=null,tick=0;
+try{const d=JSON.parse(localStorage.getItem("pomo"));if(d&&PD[d.m]&&Number.isFinite(d.left))T=d}catch(e){}
+if(T.day!==today){T.day=today;T.n=0}
+function save(){try{localStorage.setItem("pomo",JSON.stringify(T))}catch(e){}}
+function beep(){if(!ac)return;[0,.3,.6].forEach(t=>{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=880;o.connect(g);g.connect(ac.destination);g.gain.setValueAtTime(.2,ac.currentTime+t);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+t+.25);o.start(ac.currentTime+t);o.stop(ac.currentTime+t+.25)})}
+function mode(m){T.m=m;T.end=0;T.left=PD[m];save();paint()}
+function next(done){if(T.m===0){if(done)T.n++;mode(done&&T.n%4===0?2:1)}else mode(0)}
+function paint(){
+ const left=T.end?Math.max(0,Math.ceil((T.end-Date.now())/1000)):T.left,time=String(Math.floor(left/60)).padStart(2,"0")+":"+String(left%60).padStart(2,"0");
+ $("pt").textContent=time;$("pl").textContent=PL[T.m];$("pr").style.strokeDashoffset=100-left/PD[T.m]*100;
+ $("ps").textContent=T.end?"إيقاف مؤقت":left<PD[T.m]?"كمّل":"ابدأ";
+ $("pn").textContent="جلسات التركيز النهارده: "+T.n;
+ $("pb").textContent=T.end?time:"⏱";$("pb").classList.toggle("on",!!T.end);document.title=T.end?time+" · OWL":"OWL";
+ document.querySelectorAll(".pmodes button").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.m===T.m));
+ clearInterval(tick);if(T.end)tick=setInterval(()=>{if(Date.now()>=T.end){beep();next(true);openP(true)}else paint()},250)}
+function openP(v){$("pc").hidden=!v;$("pb").setAttribute("aria-expanded",v);if(v)openQ(false)}
+$("pb").onclick=()=>openP($("pc").hidden);
+$("qb").addEventListener("click",()=>openP(false));
+$("px").onclick=()=>{openP(false);$("pb").focus()};
+$("ps").onclick=()=>{try{ac=ac||new AudioContext();ac.resume()}catch(e){}
+ if(T.end){T.left=Math.max(1,Math.ceil((T.end-Date.now())/1000));T.end=0}else T.end=Date.now()+T.left*1000;save();paint()};
+$("pz").onclick=()=>mode(T.m);
+$("pk").onclick=()=>next(false);
+document.querySelectorAll(".pmodes button").forEach(b=>b.onclick=()=>mode(+b.dataset.m));
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("pc").hidden&&!$("v").open)$("px").click()});
+if(T.end&&T.end<=Date.now())next(true);else paint();
+let me="";try{me=(localStorage.getItem("name")||"").trim().slice(0,30)}catch(e){}
+function record(){try{if(!me||localStorage.getItem("logged")===me)return}catch(e){}
+ const n=me;fetch("https://script.google.com/macros/s/AKfycbz_Yz1jt6NhxjnmF2t6W0_jetmXbZ_MGdYhUgZV4CACOinEVN1p_-ip3RVoRL3p9RF5/exec",{method:"POST",mode:"no-cors",keepalive:true,body:n}).then(()=>{try{localStorage.setItem("logged",n)}catch(e){}}).catch(()=>{})}
+function greet(){$("who").hidden=!me;$("who").textContent="👋 أهلًا، "+me}
+function ask(){$("ln").value=me;if(!$("lg").open)$("lg").showModal()}
+$("lf").onsubmit=e=>{e.preventDefault();const v=$("ln").value.trim();if(!v)return;me=v;try{localStorage.setItem("name",me)}catch(x){}greet();record();$("lg").close()};
+$("lg").oncancel=e=>{if(!me)e.preventDefault()};
+$("lg").onclose=()=>{if(!me)ask()};
+$("who").onclick=ask;
+greet();if(me)record();else ask();
+</script>
+</body>
+</html>
